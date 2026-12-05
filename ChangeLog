@@ -196,4 +196,57 @@ plainspoken, direct, and without forced slang.
   CC BY-SA 4.0 license text in `by-sa.markdown`.
 - Removed `licensing/agpl-3.0.md` and the former document-specific
   `licensing/exception.md`, and updated the README license notices.
-- AGPLv3-or-later ve Bilimsel Sosyalizm eklendi.
+- Added `society/merkez.pdf`, a Turkish-language Marxist-Leninist,
+  socialist, and communist analysis of a business, and
+  `society/merkeziyetsiz.pdf`, a Turkish-language decentralized
+  AGPLv3-or-later business and organization model.
+
+## 2026-11-17
+
+- Added the engineering manifestos under `serve/`, each in Markdown and PDF
+  formats:
+  - `serve/mission_critical_service_manifesto`: an English-language manifesto
+    on coding as a service to humanity, 24/7/365 reliability, zero single
+    points of failure, defensive engineering, observability, and recovery for
+    mission-critical and life-critical systems.
+  - `serve/insanliga_hizmet_manifestosu`: the Turkish-language edition of the
+    same manifesto, framed around service, trust, and excellence.
+
+## 2026-11-23
+
+- Added `massforge/massforge.pdf` and `massforge/massforge.txt`: a
+  Turkish-language architecture assessment of MassForge and the "Centrum &
+  Next" matryoshka model for a global free software and data center
+  federation, covering single-domain versus independent-domain trade-offs,
+  ActivityPub federation, geographic layers, and petabyte-scale redundancy.
+
+## 2026-11-29
+
+- Added `massforge/massforgedetails.pdf`: a Turkish-language technical
+  architecture, migration, and licensing guide for MassForge, covering license
+  compatibility with Forgejo and Woodpecker CI, the Strangler Fig transition
+  strategy, the monorepo layout, clean-room rewrite rules, and file standards.
+
+## 2026-11-30
+
+- Added `massforge/massforge_mimarisi_ozeti.pdf`: a Turkish-language summary
+  report on the MassForge architecture and federation management, covering the
+  C/C++23 and GNU Assembler transition, the "Centrum & Next" layers, the
+  technology stack, and Forgejo and Woodpecker CI migration.
+- Added `massforge/MassForge_ve_Bağımsız_Git_Ekosisteminin_Geleceği.mp4`: a
+  Turkish-language video on MassForge and the future of an independent Git
+  ecosystem.
+
+## 2026-12-01
+
+- Added `massforge/gitservers.pdf`: a Turkish-language chat-style guide to Git
+  hosting platforms and infrastructure, from cloud and self-hosted services to
+  P2P, federated, Tor/I2P, mailing-list, and low-level wire-protocol
+  approaches.
+- Added `massforge/pullrequestdeletebranch.pdf`: an English-language note on
+  automatically deleting pull request branches after merge, comparing GitHub,
+  GitLab, Azure DevOps, and Bitbucket.
+- Added `networking/evo.pdf`: a Turkish-language guide to the evolution of the
+  Internet and network engineering, how network stacks are coded across BSD,
+  macOS, Linux, and Windows, and how that history parallels the GNU Emacs
+  ecosystem.

@@ -35,6 +35,7 @@ konuşma diline yakın bir New York üslubunda ABD İngilizcesi kullanır.
 - [Federe metin tabanlı sohbet ağı mimarisi ve IRC otomasyonu rehberi (İngilizce)](<networking/federated-irc-architecture-guide.pdf>)
 - [Özel Matrix ve Element kurulumu rehberi (İngilizce)](<networking/matrix.pdf>): Sunucu yalıtımını, istemci özelleştirmesini, LDAP ve Active Directory entegrasyonunu ve farklı platformlardaki istemcileri ele alır.
 - [matrix-rust-sdk sunumu (İngilizce)](<networking/matrix_rust_sdk_nyc_presentation.pptx>): SDK'nın mimarisini, şifrelemeyi, asenkron bot örneğini, işletim konularını ve platformlar arası kullanımı ele alır.
+- [İnternetin, ağ mühendisliğinin ve GNU Emacs ekosisteminin evrimi](<networking/evo.pdf>): İnternetin ve ağ mühendisliğinin tarihini, ağ yığınlarının BSD, macOS, Linux ve Windows'ta nasıl kodlandığını ve GNU Emacs'in paralel evrimini ele alır.
 - [Unix geliştirme](<unix/unixdev.pdf>) ([düzenlenebilir ODT](<unix/unixdev.odt>))
 
 ### Lisp ve Kabuk Dilleri
@@ -51,6 +52,17 @@ konuşma diline yakın bir New York üslubunda ABD İngilizcesi kullanır.
 - [Git ve CI/CD platformu mimari tasarımı](<massforge/git_platform_mimari_tasarimi.pdf>) ([Markdown](<massforge/git_platform_mimari_tasarimi.md>)): C/C++ ve GNU Assembler odaklı, yüksek performanslı bir Git ve CI/CD platformunun çekirdek, depolama, CI/CD motoru, web teknolojileri ve ölçekleme başlıklarını kapsayan mimari yol haritası.
 - [Forgejo kayıt onayı ve yönetici bildirim ayarları](<massforge/forgejo-kayit-onay-ayarlari.pdf>): Kayıt onayı ve e-posta bildirimlerinin yapılandırılmasını, Forgejo'nun yeniden başlatılmasını ve e-posta gönderiminin test edilmesini anlatan Türkçe rehber.
 - [Forgejo ve Woodpecker CI altyapı ve bütçe planı](<massforge/forgejo_infrastructure.pdf>): Çoklu mimaride derleme ve donanım testleri için önerilen altyapıyı, donanım ihtiyaçlarını, veri merkezi kapasitesini ve tahmini maliyetleri ele alan Türkçe rapor.
+- [MassForge mimari değerlendirmesi: "Centrum & Next" küresel federasyon modeli](<massforge/massforge.pdf>) ([düz metin](<massforge/massforge.txt>)): Tek alan adı ile bağımsız alan adları arasındaki federasyon tercihlerini, ActivityPub ve ForgeFed bağlantılarını, coğrafi katmanları ve petabayt ölçeğinde yedekliliği ele alan değerlendirme.
+- [MassForge proje detayları: teknik mimari, geçiş ve lisanslama](<massforge/massforgedetails.pdf>): Forgejo ve Woodpecker CI ile AGPL-3.0-or-later lisans uyumunu, Strangler Fig geçişini, monorepo düzenini ve temiz oda yeniden yazım kurallarını ele alır.
+- [MassForge mimarisi ve federasyon yönetimi özeti](<massforge/massforge_mimarisi_ozeti.pdf>): C/C++23 ve GNU Assembler geçişini, "Centrum & Next" katmanlarını, teknoloji yığınını ve Forgejo ile Woodpecker CI göçünü ele alan özet rapor.
+- [Git barındırma platformları ve altyapı rehberi](<massforge/gitservers.pdf>): Bulut, kendi sunucuda barındırma, P2P, federe, Tor/I2P, e-posta listesi ve düşük seviyeli Git barındırma yaklaşımlarını kapsayan geniş bir rehber.
+- [Birleştirme sonrası pull request dalını otomatik silme (İngilizce)](<massforge/pullrequestdeletebranch.pdf>): GitHub, GitLab, Azure DevOps ve Bitbucket'taki ayarları ve alternatif çözümleri karşılaştırır.
+- [MassForge ve bağımsız Git ekosisteminin geleceği (Türkçe video)](<massforge/MassForge_ve_Bağımsız_Git_Ekosisteminin_Geleceği.mp4>): MassForge vizyonunu ve bağımsız bir Git ekosistemini ele alan video.
+
+### Hizmet ve Güvenilirlik Mühendisliği
+
+- [Görev kritik hizmet manifestosu (İngilizce)](<serve/mission_critical_service_manifesto.pdf>) ([Markdown](<serve/mission_critical_service_manifesto.md>)): İnsanlığa hizmet olarak kod yazmayı, 7/24/365 güvenilirliği, tek nokta arızası olmamasını, savunmacı mühendisliği, gözlemlenebilirliği ve hızlı kurtarmayı ele alan mühendislik ilkeleri.
+- [İnsanlığa hizmet manifestosu](<serve/insanliga_hizmet_manifestosu.pdf>) ([Markdown](<serve/insanliga_hizmet_manifestosu.md>)): Aynı manifestonun Türkçe sürümü; görev kritik ve hayat kritik sistemlerde hizmet, emanet ve ihsan bilincini merkeze alır.
 
 ### Topluluklar, Kuruluşlar ve Hizmetler
 
@@ -190,6 +202,27 @@ Depoda ilk commit'ten son proje commit'ine kadar yapılan değişikliklerin
   sonraki sürüm belirlendi. CC BY-SA 4.0 metni eklendi, ayrı AGPL metni ve
   eski lisans istisnası dosyası kaldırıldı ve README lisans bildirimleri
   güncellendi.
+- **14 Kasım 2026:** `society/merkez.pdf` adlı, iş dünyasını
+  Marksist-Leninist, sosyalist ve komünist bakış açısıyla ele alan belge ile
+  `society/merkeziyetsiz.pdf` adlı, AGPLv3-or-later odaklı merkeziyetsiz iş ve
+  organizasyon modeli eklendi.
+- **17 Kasım 2026:** Görev kritik hizmet manifestoları `serve/` altına
+  İngilizce ve Türkçe olarak, her biri Markdown ve PDF biçiminde eklendi.
+  Belgeler 7/24/365 güvenilirliği, savunmacı mühendisliği, gözlemlenebilirliği
+  ve hayat kritik sistemlerde hızlı kurtarmayı ele alır.
+- **23 Kasım 2026:** MassForge mimari değerlendirmesi PDF ve düz metin
+  biçiminde eklendi. Belge "Centrum & Next" federasyon modelini, ActivityPub
+  bağlantılarını, coğrafi katmanları ve petabayt ölçeğinde yedekliliği ele
+  alır.
+- **29 Kasım 2026:** MassForge teknik mimari, geçiş ve lisanslama rehberi
+  eklendi. Rehber lisans uyumunu, Strangler Fig geçişini, monorepo düzenini ve
+  temiz oda yeniden yazım kurallarını ele alır.
+- **30 Kasım 2026:** MassForge mimarisi ve federasyon yönetimi özet raporu ile
+  MassForge vizyonunu ve bağımsız bir Git ekosisteminin geleceğini ele alan
+  video eklendi.
+- **1 Aralık 2026:** Git barındırma platformları ve altyapı rehberi, birleştirme
+  sonrası pull request dalını otomatik silmeye dair bir not ve İnternetin, ağ
+  mühendisliğinin ve GNU Emacs ekosisteminin evrimini anlatan rehber eklendi.
 
 [ChangeLog](<ChangeLog>), ilk commit'ten son proje commit'ine kadar olan
 değişiklikleri tarih sırasıyla ve eklenen belgelerin adlarıyla kaydeder.

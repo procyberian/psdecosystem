@@ -35,6 +35,7 @@ plainspoken and direct, never dressed up in forced slang.
 - [Federated text-based chat network architecture and IRC automation guide (English)](<networking/federated-irc-architecture-guide.pdf>)
 - [Private Matrix and Element deployment guide (English)](<networking/matrix.pdf>): covers server isolation, client customization, LDAP and Active Directory integration, and multiplatform clients.
 - [matrix-rust-sdk presentation (English)](<networking/matrix_rust_sdk_nyc_presentation.pptx>): a presentation on the SDK's architecture, encryption, async bot example, operations, and cross-platform use.
+- [The evolution of the Internet, network engineering, and the GNU Emacs ecosystem (Turkish)](<networking/evo.pdf>): traces the history of the Internet and network engineering, how network stacks are coded across BSD, macOS, Linux, and Windows, and the parallel evolution of GNU Emacs.
 - [Unix Development](<unix/unixdev.pdf>) ([editable ODT](<unix/unixdev.odt>))
 
 ### Lisp and Shell Languages
@@ -51,6 +52,17 @@ plainspoken and direct, never dressed up in forced slang.
 - [Git and CI/CD platform architecture design (Turkish)](<massforge/git_platform_mimari_tasarimi.pdf>) ([Markdown](<massforge/git_platform_mimari_tasarimi.md>)): an architecture roadmap for a high-performance Git and CI/CD platform using C/C++ and GNU Assembler, covering the core, storage, CI/CD engine, web stack, and scaling.
 - [Forgejo registration approval and administrator notification settings (Turkish)](<massforge/forgejo-kayit-onay-ayarlari.pdf>): a guide to configuring registration approval and email notifications, restarting Forgejo, and testing mail delivery.
 - [Forgejo and Woodpecker CI infrastructure and budget plan (Turkish)](<massforge/forgejo_infrastructure.pdf>): a proposed multi-architecture build and hardware testing infrastructure, with hardware, data center capacity, and cost estimates.
+- [MassForge architecture assessment: the "Centrum & Next" global federation model (Turkish)](<massforge/massforge.pdf>) ([plain text](<massforge/massforge.txt>)): an assessment of single-domain versus independent-domain federation, ActivityPub and ForgeFed links, geographic layers, and petabyte-scale redundancy.
+- [MassForge project details: technical architecture, migration, and licensing (Turkish)](<massforge/massforgedetails.pdf>): covers AGPL-3.0-or-later license compatibility with Forgejo and Woodpecker CI, the Strangler Fig transition, the monorepo layout, and clean-room rewrite rules.
+- [MassForge architecture and federation management summary (Turkish)](<massforge/massforge_mimarisi_ozeti.pdf>): a summary report on the C/C++23 and GNU Assembler transition, the "Centrum & Next" layers, the technology stack, and Forgejo and Woodpecker CI migration.
+- [Git hosting platforms and infrastructure guide (Turkish)](<massforge/gitservers.pdf>): a wide-ranging guide to cloud, self-hosted, P2P, federated, Tor/I2P, mailing-list, and low-level Git hosting approaches.
+- [Automatically deleting pull request branches after merge (English)](<massforge/pullrequestdeletebranch.pdf>): compares the available settings and workarounds on GitHub, GitLab, Azure DevOps, and Bitbucket.
+- [MassForge and the future of an independent Git ecosystem (Turkish video)](<massforge/MassForge_ve_Bağımsız_Git_Ekosisteminin_Geleceği.mp4>): a video discussion of the MassForge vision and an independent Git ecosystem.
+
+### Service and Reliability Engineering
+
+- [Mission-critical service manifesto (English)](<serve/mission_critical_service_manifesto.pdf>) ([Markdown](<serve/mission_critical_service_manifesto.md>)): engineering principles for coding as a service to humanity, 24/7/365 reliability, zero single points of failure, defensive engineering, observability, and rapid recovery.
+- [Manifesto for service to humanity (Turkish)](<serve/insanliga_hizmet_manifestosu.pdf>) ([Markdown](<serve/insanliga_hizmet_manifestosu.md>)): the Turkish-language edition of the same manifesto, centered on service, trust, and excellence in mission-critical and life-critical systems.
 
 ### Community, Organizations, and Services
 
@@ -191,6 +203,26 @@ below:
   to AGPL 3.0-or-later and set the documentation license to CC BY-SA 4.0 or
   later. Added the CC BY-SA 4.0 text, removed the separate AGPL text and
   former license exception file, and updated the README license notices.
+- **November 14, 2026:** Added `society/merkez.pdf`, a Marxist-Leninist,
+  socialist, and communist analysis of a business, and
+  `society/merkeziyetsiz.pdf`, a decentralized AGPLv3-or-later business and
+  organization model.
+- **November 17, 2026:** Added the mission-critical service manifestos under
+  `serve/` in English and Turkish, each in Markdown and PDF formats, covering
+  24/7/365 reliability, defensive engineering, observability, and rapid
+  recovery for life-critical systems.
+- **November 23, 2026:** Added the MassForge architecture assessment in PDF and
+  plain-text formats, covering the "Centrum & Next" federation model,
+  ActivityPub links, geographic layers, and petabyte-scale redundancy.
+- **November 29, 2026:** Added the MassForge technical architecture, migration,
+  and licensing guide, covering license compatibility, the Strangler Fig
+  transition, the monorepo layout, and clean-room rewrite rules.
+- **November 30, 2026:** Added the MassForge architecture and federation
+  management summary report and a video on MassForge and the future of an
+  independent Git ecosystem.
+- **December 1, 2026:** Added a Git hosting platform and infrastructure guide,
+  a note on automatic pull request branch deletion, and a guide to the
+  evolution of the Internet, network engineering, and the GNU Emacs ecosystem.
 
 The [ChangeLog](<ChangeLog>) records changes from the first commit through
 the latest project commit and names the documents added at each stage.
