@@ -76,6 +76,14 @@ konuşma diline yakın bir New York üslubunda ABD İngilizcesi kullanır.
 - [Serebral](<organizations/serebral.pdf>)
 - [MassCollabs hizmetleri](<organizations/mass.tr.pdf>)
 
+### PSD Organizasyonu ve Yönetişim
+
+- [PSD kurucu rehberi (Türkçe)](<psdorgdoc/PSD_TR.md>) ([PDF](<psdorgdoc/psd_tr.pdf>); [İngilizce Markdown](<psdorgdoc/PSD_EN.md>), [PDF](<psdorgdoc/psd_en.pdf>); [tam bütünleşik Türkçe rehber](<psdorgdoc/psd.pdf>)): manifesto, free ve non-free depo mimarisi, GCC odaklı bağımlılık politikaları ve davranış kurallarını bir arada sunar.
+- [PSD felsefi ve yapısal manifestosu](<psdorgdoc/we.pdf>): materyalist ve pragmatik UNIX mühendisliği, Ubuntu felsefesi ve karşılıklı yardımlaşma, eşitlikçi ve şeffaf yönetişim ile açık kaynak iş modeli olmak üzere dört temel sütun.
+- [Katkı ve Davranış Kuralları (Türkçe)](<psdorgdoc/COC_TR.md>) ([PDF](<psdorgdoc/coc_tr.pdf>); [İngilizce Markdown](<psdorgdoc/COC_EN.md>), [PDF](<psdorgdoc/coc_en.pdf>); [tam Türkçe sürüm](<psdorgdoc/coc.pdf>)): Ubuntu ve dayanışma ilkesi, makamsız yönetişim, materyalist iletişim, kabul edilemez davranışlar, lisans uyumu ve sorumlu güvenlik bildirimi.
+- [Katkı rehberi (İngilizce)](<psdorgdoc/CONTRIBUTING.md>) ([PDF](<psdorgdoc/contributing.pdf>)): depo hedefi, dal ve commit standartları, Geliştirici Kaynak Sertifikası (DCO), zorunlu kriptografik imzalama ve hermetic derleme kontrolleri.
+- [Güvenlik politikası (İngilizce)](<psdorgdoc/SECURITY.md>) ([PDF](<psdorgdoc/security.pdf>); [2. sürüm](<psdorgdoc/SECURITY (2).md>), [PDF](<psdorgdoc/security-v2.pdf>)): `abuse@qbnetworks.xyz` adresine özel bildirim, PGP anahtar hiyerarşisi, yanıt SLA'ları ve güvenli liman. 2. sürüm resmi GPG anahtar kimliği `0xA45FAA3685170E38` ile anahtar doğrulama komutlarını ekler.
+
 ### Lisanslama
 
 - [Lisanslama 101](<licensing/lisanslama-101.pdf>) ve [Lisanslama 101, 2. belge](<licensing/lisanslama-101-2.pdf>)
@@ -240,6 +248,10 @@ Depoda ilk commit'ten son proje commit'ine kadar yapılan değişikliklerin
   politikasını ele alan Türkçe rehber eklendi. Rehber başlangıçtaki free ve
   non-free ayrımını, bağımlılık kurallarını ve daha ince depo dallarına geçiş
   yolunu kapsar.
+- **6 Aralık 2026:** `psdorgdoc/` organizasyon belge seti eklendi. PSD kurucu
+  rehberi ve manifestosu İngilizce ve Türkçe, Katkı ve Davranış Kuralları,
+  katkı rehberi ve güvenlik politikasının resmi GPG anahtar ayrıntılarını
+  içeren iki sürümü yer alıyor.
 
 [ChangeLog](<ChangeLog>), ilk commit'ten son proje commit'ine kadar olan
 değişiklikleri tarih sırasıyla ve eklenen belgelerin adlarıyla kaydeder.

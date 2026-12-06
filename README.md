@@ -76,6 +76,14 @@ plainspoken and direct, never dressed up in forced slang.
 - [Serebral](<organizations/serebral.pdf>)
 - [MassCollabs services](<organizations/mass.tr.pdf>)
 
+### PSD Organization and Governance
+
+- [PSD founding guide (English)](<psdorgdoc/PSD_EN.md>) ([PDF](<psdorgdoc/psd_en.pdf>); [Turkish Markdown](<psdorgdoc/PSD_TR.md>), [PDF](<psdorgdoc/psd_tr.pdf>); [full integrated Turkish guide](<psdorgdoc/psd.pdf>)): the manifesto, free and non-free repository architecture, GCC-centric dependency policies, and the code of conduct in one place.
+- [PSD philosophical and structural manifesto (Turkish)](<psdorgdoc/we.pdf>): the four pillars of materialist and pragmatic UNIX engineering, Ubuntu philosophy and mutual aid, egalitarian and transparent governance, and an open-source business model.
+- [Code of Conduct (English)](<psdorgdoc/COC_EN.md>) ([PDF](<psdorgdoc/coc_en.pdf>); [Turkish Markdown](<psdorgdoc/COC_TR.md>), [PDF](<psdorgdoc/coc_tr.pdf>); [full Turkish version](<psdorgdoc/coc.pdf>)): Ubuntu and mutual aid, non-hierarchical governance, materialist communication, unacceptable behavior, license compliance, and responsible disclosure.
+- [Contributing guide (English)](<psdorgdoc/CONTRIBUTING.md>) ([PDF](<psdorgdoc/contributing.pdf>)): repository targeting, branch and commit standards, the Developer Certificate of Origin, mandatory cryptographic signing, and hermetic build checks.
+- [Security policy (English)](<psdorgdoc/SECURITY.md>) ([PDF](<psdorgdoc/security.pdf>); [version 2](<psdorgdoc/SECURITY (2).md>), [PDF](<psdorgdoc/security-v2.pdf>)): private reporting to `abuse@qbnetworks.xyz`, the PGP key hierarchy, response SLAs, and safe harbor. Version 2 adds the official GPG key ID `0xA45FAA3685170E38` and key verification commands.
+
 ### Licensing
 
 - [Licensing 101](<licensing/lisanslama-101.pdf>) and [Licensing 101, document 2](<licensing/lisanslama-101-2.pdf>)
@@ -240,6 +248,10 @@ below:
   the base repository architecture and license policy, covering the initial
   free and non-free split, dependency rules, and a path to finer repository
   branches.
+- **December 6, 2026:** Added the `psdorgdoc/` organization document set,
+  including the PSD founding guide and manifesto in English and Turkish, the
+  Code of Conduct, the contributing guide, and two revisions of the security
+  policy with the official GPG key details.
 
 The [ChangeLog](<ChangeLog>) records changes from the first commit through
 the latest project commit and names the documents added at each stage.

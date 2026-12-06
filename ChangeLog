@@ -274,3 +274,24 @@ plainspoken, direct, and without forced slang.
   non-free model, dependency rules, strategic advantages, and a path to
   splitting the repositories into core, community, firmware, and commercial
   branches as the distribution grows.
+- Added the `psdorgdoc/` organization document set for Procyberian Systems
+  Distribution (PSD):
+  - `we.pdf`: a Turkish-language philosophical and structural manifesto
+    covering materialist and pragmatic UNIX engineering, Ubuntu philosophy,
+    transparent non-hierarchical governance, and an open-source business model.
+  - `psd.pdf`, `psd_en.pdf`, `psd_tr.pdf`, `PSD_EN.md`, and `PSD_TR.md`: the
+    founding guide in Turkish and English, covering the manifesto, the free and
+    non-free repository architecture, GCC-centric dependency policies, and the
+    code of conduct.
+  - `coc.pdf`, `coc_en.pdf`, `coc_tr.pdf`, `COC_EN.md`, and `COC_TR.md`: the
+    Code of Conduct in Turkish and English, covering Ubuntu and mutual aid,
+    non-hierarchical governance, materialist communication, unacceptable
+    behavior, license compliance, and responsible disclosure.
+  - `contributing.pdf` and `CONTRIBUTING.md`: an English-language contributing
+    guide covering repository targeting, branch and commit standards, the
+    Developer Certificate of Origin, mandatory cryptographic signing, and
+    hermetic build checks.
+  - `security.pdf`, `security-v2.pdf`, `SECURITY.md`, and `SECURITY (2).md`:
+    the security policy in two revisions, covering private reporting, the PGP
+    key hierarchy, response SLAs, safe harbor, and the official GPG key ID
+    `0xA45FAA3685170E38`.
