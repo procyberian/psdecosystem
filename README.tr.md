@@ -20,6 +20,7 @@ konuşma diline yakın bir New York üslubunda ABD İngilizcesi kullanır.
 - [Linux çekirdeğini modifiye eden şirketler ve amaçları](<ecosystem/linux_kernel_modifikasyonlari.pdf>)
 - [Yazılım dünyasının bilinen manifestoları](<ecosystem/Yazılım Dünyasının Bilinen Manifestoları.md>): Agile, UNIX felsefesi, GNU, The Cathedral and the Bazaar, Reactive, DevOps ve CAMS, Software Craftsmanship, The Conscience of a Hacker, No Silver Bullet ve Cluetrain manifestolarına genel bir bakış ve önerilen ilk beş okuma listesi.
 - [Ofis yazılımı sürüm stratejisi](<ecosystem/Ofis Yazılımı Sürüm Stratejisi.pdf>): İç kullanımdan (dogfooding) pilot kurumlara, beta, release candidate ve kararlı LTS sürümlerine uzanan aşamalı sürüm modeli ile Microsoft 365 tarzı Canary, Insider, Current, Enterprise ve LTSC kanalları.
+- [GNU/Linux dağıtımı depo ve mimari politikaları](<ecosystem/policies.pdf>): Debian'ın main, contrib, non-free ve non-free-firmware kategorileri, Debian ile Ubuntu depo modelleri, çekirdek/topluluk/üçüncü taraf hibrit yönetişim yapısı ve GCC odaklı, sıfıra yakın bağımlılıklı GNOME dağıtım mimarisi.
 
 ### Kullanıcı Arayüzleri ve Geliştirme
 
@@ -230,6 +231,10 @@ Depoda ilk commit'ten son proje commit'ine kadar yapılan değişikliklerin
   listesini ele alan Türkçe derleme ile `ecosystem/Ofis Yazılımı Sürüm
   Stratejisi.pdf` adlı, ofis yazılımı sürüm stratejisini ve Microsoft 365
   tarzı sürüm kanallarını anlatan Türkçe rehber eklendi.
+- **6 Aralık 2026:** `ecosystem/policies.pdf` adlı, GNU/Linux dağıtımı depo ve
+  mimari politikalarını ele alan Türkçe rehber eklendi. Rehber Debian ve Ubuntu
+  depo modellerini, hibrit yönetişim yapısını ve GCC odaklı, sıfıra yakın
+  bağımlılıklı GNOME dağıtım mimarisini kapsar.
 
 [ChangeLog](<ChangeLog>), ilk commit'ten son proje commit'ine kadar olan
 değişiklikleri tarih sırasıyla ve eklenen belgelerin adlarıyla kaydeder.

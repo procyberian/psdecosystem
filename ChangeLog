@@ -263,3 +263,9 @@ plainspoken, direct, and without forced slang.
   institutions, beta, release candidates, stable LTS releases, maintenance,
   and Microsoft 365-style canary, insider, current, enterprise, and LTSC
   channels.
+- Added `ecosystem/policies.pdf`: a Turkish-language guide to GNU/Linux
+  distribution repository and architecture policies, covering Debian's main,
+  contrib, non-free, and non-free-firmware categories, the Debian and Ubuntu
+  repository models, a hybrid core, community, and third-party governance
+  structure, and a GCC-focused GNOME distribution architecture with near-zero
+  dependencies.
