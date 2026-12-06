@@ -21,6 +21,7 @@ plainspoken and direct, never dressed up in forced slang.
 - [Well-known software manifestos (Turkish)](<ecosystem/Yazılım Dünyasının Bilinen Manifestoları.md>): a survey of Agile, the Unix philosophy, GNU, The Cathedral and the Bazaar, Reactive, DevOps and CAMS, Software Craftsmanship, The Conscience of a Hacker, No Silver Bullet, and Cluetrain, plus a suggested top-five reading list.
 - [Office software release strategy (Turkish)](<ecosystem/Ofis Yazılımı Sürüm Stratejisi.pdf>): a staged release model from dogfooding and pilot institutions through beta, release candidates, and stable LTS releases, with Microsoft 365-style canary, insider, current, enterprise, and LTSC channels.
 - [GNU/Linux distribution repository and architecture policies (Turkish)](<ecosystem/policies.pdf>): Debian's main, contrib, non-free, and non-free-firmware categories, the Debian and Ubuntu repository models, a hybrid core, community, and third-party governance structure, and a GCC-focused GNOME distribution architecture with near-zero dependencies.
+- [Base repository architecture and license policy (Turkish)](<ecosystem/base.pdf>): an initial two-tier free and non-free repository model, one-way dependency rules, strategic advantages, and a path to splitting into core, community, firmware, and commercial branches as the distribution grows.
 
 ### User Interfaces and Development
 
@@ -235,6 +236,10 @@ below:
   guide to GNU/Linux distribution repository and architecture policies,
   covering Debian and Ubuntu repository models, a hybrid governance structure,
   and a GCC-focused GNOME distribution with near-zero dependencies.
+- **December 6, 2026:** Added `ecosystem/base.pdf`, a Turkish-language guide to
+  the base repository architecture and license policy, covering the initial
+  free and non-free split, dependency rules, and a path to finer repository
+  branches.
 
 The [ChangeLog](<ChangeLog>) records changes from the first commit through
 the latest project commit and names the documents added at each stage.

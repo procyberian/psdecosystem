@@ -269,3 +269,8 @@ plainspoken, direct, and without forced slang.
   repository models, a hybrid core, community, and third-party governance
   structure, and a GCC-focused GNOME distribution architecture with near-zero
   dependencies.
+- Added `ecosystem/base.pdf`: a Turkish-language guide to the base repository
+  architecture and license policy, covering an initial two-tier free and
+  non-free model, dependency rules, strategic advantages, and a path to
+  splitting the repositories into core, community, firmware, and commercial
+  branches as the distribution grows.
