@@ -250,3 +250,16 @@ plainspoken, direct, and without forced slang.
   Internet and network engineering, how network stacks are coded across BSD,
   macOS, Linux, and Windows, and how that history parallels the GNU Emacs
   ecosystem.
+
+## 2026-12-06
+
+- Added `ecosystem/Yazılım Dünyasının Bilinen Manifestoları.md`: a
+  Turkish-language survey of well-known software manifestos, including Agile,
+  the Unix philosophy, GNU, The Cathedral and the Bazaar, Reactive, DevOps and
+  CAMS, Software Craftsmanship, The Conscience of a Hacker, No Silver Bullet,
+  and Cluetrain, with a suggested top-five reading list.
+- Added `ecosystem/Ofis Yazılımı Sürüm Stratejisi.pdf`: a Turkish-language
+  guide to office software release strategy, covering dogfooding, pilot
+  institutions, beta, release candidates, stable LTS releases, maintenance,
+  and Microsoft 365-style canary, insider, current, enterprise, and LTSC
+  channels.

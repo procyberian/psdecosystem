@@ -18,6 +18,8 @@ plainspoken and direct, never dressed up in forced slang.
 - [What Is PSD?](<ecosystem/psdnedir.pdf>)
 - [Civilian PSD GNU/Linux Copyleft](<ecosystem/psdgnulinux_sivil_copyleft.pdf>)
 - [Companies that modify the Linux kernel and why (Turkish)](<ecosystem/linux_kernel_modifikasyonlari.pdf>)
+- [Well-known software manifestos (Turkish)](<ecosystem/Yazılım Dünyasının Bilinen Manifestoları.md>): a survey of Agile, the Unix philosophy, GNU, The Cathedral and the Bazaar, Reactive, DevOps and CAMS, Software Craftsmanship, The Conscience of a Hacker, No Silver Bullet, and Cluetrain, plus a suggested top-five reading list.
+- [Office software release strategy (Turkish)](<ecosystem/Ofis Yazılımı Sürüm Stratejisi.pdf>): a staged release model from dogfooding and pilot institutions through beta, release candidates, and stable LTS releases, with Microsoft 365-style canary, insider, current, enterprise, and LTSC channels.
 
 ### User Interfaces and Development
 
@@ -223,6 +225,11 @@ below:
 - **December 1, 2026:** Added a Git hosting platform and infrastructure guide,
   a note on automatic pull request branch deletion, and a guide to the
   evolution of the Internet, network engineering, and the GNU Emacs ecosystem.
+- **December 6, 2026:** Added `ecosystem/Yazılım Dünyasının Bilinen
+  Manifestoları.md`, a Turkish-language survey of well-known software
+  manifestos and a suggested reading list, and `ecosystem/Ofis Yazılımı Sürüm
+  Stratejisi.pdf`, a Turkish-language guide to office software release
+  strategy and Microsoft 365-style release channels.
 
 The [ChangeLog](<ChangeLog>) records changes from the first commit through
 the latest project commit and names the documents added at each stage.

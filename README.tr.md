@@ -18,6 +18,8 @@ konuşma diline yakın bir New York üslubunda ABD İngilizcesi kullanır.
 - [PSD nedir?](<ecosystem/psdnedir.pdf>)
 - [Sivil PSD GNU/Linux Copyleft](<ecosystem/psdgnulinux_sivil_copyleft.pdf>)
 - [Linux çekirdeğini modifiye eden şirketler ve amaçları](<ecosystem/linux_kernel_modifikasyonlari.pdf>)
+- [Yazılım dünyasının bilinen manifestoları](<ecosystem/Yazılım Dünyasının Bilinen Manifestoları.md>): Agile, UNIX felsefesi, GNU, The Cathedral and the Bazaar, Reactive, DevOps ve CAMS, Software Craftsmanship, The Conscience of a Hacker, No Silver Bullet ve Cluetrain manifestolarına genel bir bakış ve önerilen ilk beş okuma listesi.
+- [Ofis yazılımı sürüm stratejisi](<ecosystem/Ofis Yazılımı Sürüm Stratejisi.pdf>): İç kullanımdan (dogfooding) pilot kurumlara, beta, release candidate ve kararlı LTS sürümlerine uzanan aşamalı sürüm modeli ile Microsoft 365 tarzı Canary, Insider, Current, Enterprise ve LTSC kanalları.
 
 ### Kullanıcı Arayüzleri ve Geliştirme
 
@@ -223,6 +225,11 @@ Depoda ilk commit'ten son proje commit'ine kadar yapılan değişikliklerin
 - **1 Aralık 2026:** Git barındırma platformları ve altyapı rehberi, birleştirme
   sonrası pull request dalını otomatik silmeye dair bir not ve İnternetin, ağ
   mühendisliğinin ve GNU Emacs ekosisteminin evrimini anlatan rehber eklendi.
+- **6 Aralık 2026:** `ecosystem/Yazılım Dünyasının Bilinen Manifestoları.md`
+  adlı, yazılım dünyasının bilinen manifestolarını ve önerilen bir okuma
+  listesini ele alan Türkçe derleme ile `ecosystem/Ofis Yazılımı Sürüm
+  Stratejisi.pdf` adlı, ofis yazılımı sürüm stratejisini ve Microsoft 365
+  tarzı sürüm kanallarını anlatan Türkçe rehber eklendi.
 
 [ChangeLog](<ChangeLog>), ilk commit'ten son proje commit'ine kadar olan
 değişiklikleri tarih sırasıyla ve eklenen belgelerin adlarıyla kaydeder.
