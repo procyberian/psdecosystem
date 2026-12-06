@@ -295,3 +295,10 @@ plainspoken, direct, and without forced slang.
     the security policy in two revisions, covering private reporting, the PGP
     key hierarchy, response SLAs, safe harbor, and the official GPG key ID
     `0xA45FAA3685170E38`.
+- Added `lisp/gnuemacs.pdf`: a Turkish-language technology-philosophy essay
+  that builds a four-link argument from human needs to computers, software,
+  Emacs, and Emacs Lisp.
+- Added `lisp/gnuemacs01.pdf`: a Turkish-language technical comparison of the
+  GNU Emacs ecosystem and Visual Studio Enterprise for GNU Assembler, C, and
+  C++ systems programming, with guidance on building a game engine on Ubuntu
+  using an open-source toolchain.

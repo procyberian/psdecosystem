@@ -45,6 +45,8 @@ konuşma diline yakın bir New York üslubunda ABD İngilizcesi kullanır.
 ### Lisp ve Kabuk Dilleri
 
 - [QShell deposunu inceleme rehberi](<lisp/bu depoda dikkat etmem gereken yerler nelerdir qsh.pdf>) ([Markdown](<lisp/bu depoda dikkat etmem gereken yerler nelerdir qsh.md>)): Guile tabanlı mimariyi, incelenmesi gereken temel dizinleri ve sistem betiklerinde QShell kullanımını ele alan Türkçe bir rehber.
+- [Dünyayı yazılım yiyorsa, yazılımı Emacs yönetir](<lisp/gnuemacs.pdf>): İnsan ihtiyaçları, bilgisayar, yazılım, Emacs ve Emacs Lisp arasında dört halkalı bir mantık zinciri kuran teknoloji felsefesi denemesi.
+- [GNU Emacs ekosistemi ve Visual Studio Enterprise karşılaştırması](<lisp/gnuemacs01.pdf>): GNU Assembler, C ve C++ sistem programlama için teknik karşılaştırma ve Ubuntu üzerinde açık kaynak araç zinciriyle oyun motoru geliştirme önerileri.
 
 ### Dağıtım Planlaması
 
@@ -252,6 +254,10 @@ Depoda ilk commit'ten son proje commit'ine kadar yapılan değişikliklerin
   rehberi ve manifestosu İngilizce ve Türkçe, Katkı ve Davranış Kuralları,
   katkı rehberi ve güvenlik politikasının resmi GPG anahtar ayrıntılarını
   içeren iki sürümü yer alıyor.
+- **6 Aralık 2026:** İki Türkçe GNU Emacs belgesi eklendi: yazılım ve Emacs
+  üzerine bir teknoloji felsefesi denemesi ile sistem programlama ve oyun motoru
+  geliştirme için GNU Emacs ekosistemi ve Visual Studio Enterprise
+  karşılaştırması.
 
 [ChangeLog](<ChangeLog>), ilk commit'ten son proje commit'ine kadar olan
 değişiklikleri tarih sırasıyla ve eklenen belgelerin adlarıyla kaydeder.

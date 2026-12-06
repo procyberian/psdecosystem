@@ -45,6 +45,8 @@ plainspoken and direct, never dressed up in forced slang.
 ### Lisp and Shell Languages
 
 - [QShell repository exploration guide (Turkish)](<lisp/bu depoda dikkat etmem gereken yerler nelerdir qsh.pdf>) ([Markdown](<lisp/bu depoda dikkat etmem gereken yerler nelerdir qsh.md>)): an overview of the Guile-based architecture and areas to examine when developing QShell for system scripting.
+- [If software is eating the world, Emacs manages the software (Turkish)](<lisp/gnuemacs.pdf>): a technology-philosophy essay that connects human needs, computers, software, Emacs, and Emacs Lisp in a four-link argument.
+- [GNU Emacs ecosystem and Visual Studio Enterprise comparison (Turkish)](<lisp/gnuemacs01.pdf>): a technical comparison for GNU Assembler, C, and C++ systems programming, with practical guidance on building a game engine on Ubuntu with an open-source toolchain.
 
 ### Distribution Planning
 
@@ -252,6 +254,10 @@ below:
   including the PSD founding guide and manifesto in English and Turkish, the
   Code of Conduct, the contributing guide, and two revisions of the security
   policy with the official GPG key details.
+- **December 6, 2026:** Added two Turkish-language GNU Emacs documents: a
+  technology-philosophy essay on software and Emacs, and a technical comparison
+  of the GNU Emacs ecosystem with Visual Studio Enterprise for systems
+  programming and game engine development.
 
 The [ChangeLog](<ChangeLog>) records changes from the first commit through
 the latest project commit and names the documents added at each stage.
