@@ -302,3 +302,9 @@ plainspoken, direct, and without forced slang.
   GNU Emacs ecosystem and Visual Studio Enterprise for GNU Assembler, C, and
   C++ systems programming, with guidance on building a game engine on Ubuntu
   using an open-source toolchain.
+
+## 2026-12-07
+
+- Added `massforge/forgejos.pdf`: an English-language comparison guide for Git
+  forges and hosted instances, covering Forgejo versus SourceHut and the
+  Codeberg, Disroot Git, and Masscollabs Forgejo instances.

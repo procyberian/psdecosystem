@@ -64,6 +64,7 @@ konuşma diline yakın bir New York üslubunda ABD İngilizcesi kullanır.
 - [Git barındırma platformları ve altyapı rehberi](<massforge/gitservers.pdf>): Bulut, kendi sunucuda barındırma, P2P, federe, Tor/I2P, e-posta listesi ve düşük seviyeli Git barındırma yaklaşımlarını kapsayan geniş bir rehber.
 - [Birleştirme sonrası pull request dalını otomatik silme (İngilizce)](<massforge/pullrequestdeletebranch.pdf>): GitHub, GitLab, Azure DevOps ve Bitbucket'taki ayarları ve alternatif çözümleri karşılaştırır.
 - [MassForge ve bağımsız Git ekosisteminin geleceği (Türkçe video)](<massforge/MassForge_ve_Bağımsız_Git_Ekosisteminin_Geleceği.mp4>): MassForge vizyonunu ve bağımsız bir Git ekosistemini ele alan video.
+- [Git forge ve örnek karşılaştırma rehberi (İngilizce)](<massforge/forgejos.pdf>): Forgejo ile SourceHut'u karşılaştırır; ardından Codeberg, Disroot Git ve Masscollabs Forgejo örneklerini yönetişim, gizlilik, ölçek ve CI/CD açısından ele alır.
 
 ### Hizmet ve Güvenilirlik Mühendisliği
 
@@ -258,6 +259,9 @@ Depoda ilk commit'ten son proje commit'ine kadar yapılan değişikliklerin
   üzerine bir teknoloji felsefesi denemesi ile sistem programlama ve oyun motoru
   geliştirme için GNU Emacs ekosistemi ve Visual Studio Enterprise
   karşılaştırması.
+- **7 Aralık 2026:** `massforge/forgejos.pdf` adlı, Forgejo ile SourceHut'u
+  karşılaştıran ve Codeberg, Disroot Git ve Masscollabs Forgejo örneklerini
+  inceleyen İngilizce rehber eklendi.
 
 [ChangeLog](<ChangeLog>), ilk commit'ten son proje commit'ine kadar olan
 değişiklikleri tarih sırasıyla ve eklenen belgelerin adlarıyla kaydeder.

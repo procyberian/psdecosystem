@@ -64,6 +64,7 @@ plainspoken and direct, never dressed up in forced slang.
 - [Git hosting platforms and infrastructure guide (Turkish)](<massforge/gitservers.pdf>): a wide-ranging guide to cloud, self-hosted, P2P, federated, Tor/I2P, mailing-list, and low-level Git hosting approaches.
 - [Automatically deleting pull request branches after merge (English)](<massforge/pullrequestdeletebranch.pdf>): compares the available settings and workarounds on GitHub, GitLab, Azure DevOps, and Bitbucket.
 - [MassForge and the future of an independent Git ecosystem (Turkish video)](<massforge/MassForge_ve_Bağımsız_Git_Ekosisteminin_Geleceği.mp4>): a video discussion of the MassForge vision and an independent Git ecosystem.
+- [Git forge and instance comparison guide (English)](<massforge/forgejos.pdf>): compares Forgejo with SourceHut, then reviews the Codeberg, Disroot Git, and Masscollabs hosted Forgejo instances in terms of governance, privacy, scale, and CI/CD.
 
 ### Service and Reliability Engineering
 
@@ -258,6 +259,9 @@ below:
   technology-philosophy essay on software and Emacs, and a technical comparison
   of the GNU Emacs ecosystem with Visual Studio Enterprise for systems
   programming and game engine development.
+- **December 7, 2026:** Added `massforge/forgejos.pdf`, an English-language
+  guide comparing Forgejo with SourceHut and reviewing the Codeberg, Disroot
+  Git, and Masscollabs hosted Forgejo instances.
 
 The [ChangeLog](<ChangeLog>) records changes from the first commit through
 the latest project commit and names the documents added at each stage.
