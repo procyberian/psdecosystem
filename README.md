@@ -23,6 +23,10 @@ plainspoken and direct, never dressed up in forced slang.
 - [GNU/Linux distribution repository and architecture policies (Turkish)](<ecosystem/policies.pdf>): Debian's main, contrib, non-free, and non-free-firmware categories, the Debian and Ubuntu repository models, a hybrid core, community, and third-party governance structure, and a GCC-focused GNOME distribution architecture with near-zero dependencies.
 - [Base repository architecture and license policy (Turkish)](<ecosystem/base.pdf>): an initial two-tier free and non-free repository model, one-way dependency rules, strategic advantages, and a path to splitting into core, community, firmware, and commercial branches as the distribution grows.
 
+### Software Development and Open Source
+
+- [Software development and open-source roadmap (Turkish)](<openfirst.pdf>): a guide from core practices to shipping your own product and gaining visibility in open source, covering deliberate practice, code review, pair programming, system design, test-driven development, open-core and MVP strategy, good first issues, documentation, and building in public.
+
 ### User Interfaces and Development
 
 - [PSD TUI](<interfaces/psdtui.pdf>) and [PSD TUI, document 2](<interfaces/psdtui2.pdf>)
@@ -262,6 +266,9 @@ below:
 - **December 7, 2026:** Added `massforge/forgejos.pdf`, an English-language
   guide comparing Forgejo with SourceHut and reviewing the Codeberg, Disroot
   Git, and Masscollabs hosted Forgejo instances.
+- **December 9, 2026:** Added `openfirst.pdf`, a Turkish-language software
+  development and open-source roadmap covering engineering practice, product
+  strategy, community contribution, and building in public.
 
 The [ChangeLog](<ChangeLog>) records changes from the first commit through
 the latest project commit and names the documents added at each stage.

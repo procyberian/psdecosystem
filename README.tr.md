@@ -23,6 +23,10 @@ konuşma diline yakın bir New York üslubunda ABD İngilizcesi kullanır.
 - [GNU/Linux dağıtımı depo ve mimari politikaları](<ecosystem/policies.pdf>): Debian'ın main, contrib, non-free ve non-free-firmware kategorileri, Debian ile Ubuntu depo modelleri, çekirdek/topluluk/üçüncü taraf hibrit yönetişim yapısı ve GCC odaklı, sıfıra yakın bağımlılıklı GNOME dağıtım mimarisi.
 - [Temel depo mimarisi ve lisans politikası](<ecosystem/base.pdf>): Başlangıç için free ve non-free olmak üzere iki katmanlı depo modeli, tek yönlü bağımlılık kuralları, stratejik avantajlar ve dağıtım büyüdükçe core, community, firmware ve commercial alt dallarına ayrılma yolu.
 
+### Yazılım Geliştirme ve Açık Kaynak
+
+- [Yazılım geliştirme ve açık kaynak yol haritası](<openfirst.pdf>): Temel pratiklerden kendi ürününü çıkarmaya ve açık kaynak dünyasında tanınmaya uzanan rehber; bilinçli pratik, kod incelemesi, eşli programlama, sistem tasarımı, test odaklı geliştirme, open-core ve MVP stratejisi, good first issue katkıları, dokümantasyon ve build in public konularını ele alır.
+
 ### Kullanıcı Arayüzleri ve Geliştirme
 
 - [PSD TUI](<interfaces/psdtui.pdf>) ve [PSD TUI, 2. belge](<interfaces/psdtui2.pdf>)
@@ -262,6 +266,9 @@ Depoda ilk commit'ten son proje commit'ine kadar yapılan değişikliklerin
 - **7 Aralık 2026:** `massforge/forgejos.pdf` adlı, Forgejo ile SourceHut'u
   karşılaştıran ve Codeberg, Disroot Git ve Masscollabs Forgejo örneklerini
   inceleyen İngilizce rehber eklendi.
+- **9 Aralık 2026:** `openfirst.pdf` adlı, mühendislik pratiği, ürün stratejisi,
+  topluluk katkısı ve build in public konularını kapsayan Türkçe yazılım
+  geliştirme ve açık kaynak yol haritası eklendi.
 
 [ChangeLog](<ChangeLog>), ilk commit'ten son proje commit'ine kadar olan
 değişiklikleri tarih sırasıyla ve eklenen belgelerin adlarıyla kaydeder.

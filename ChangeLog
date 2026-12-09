@@ -308,3 +308,11 @@ plainspoken, direct, and without forced slang.
 - Added `massforge/forgejos.pdf`: an English-language comparison guide for Git
   forges and hosted instances, covering Forgejo versus SourceHut and the
   Codeberg, Disroot Git, and Masscollabs Forgejo instances.
+
+## 2026-12-09
+
+- Added `openfirst.pdf`: a Turkish-language software development and
+  open-source roadmap for beginners, covering engineering practice, code
+  review, pair programming, system design, test-driven development, open-core
+  product strategy, good-first-issue contributions, documentation, and
+  building in public.
