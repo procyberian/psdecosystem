@@ -50,6 +50,7 @@ plainspoken and direct, never dressed up in forced slang.
 
 - [QShell repository exploration guide (Turkish)](<lisp/bu depoda dikkat etmem gereken yerler nelerdir qsh.pdf>) ([Markdown](<lisp/bu depoda dikkat etmem gereken yerler nelerdir qsh.md>)): an overview of the Guile-based architecture and areas to examine when developing QShell for system scripting.
 - [If software is eating the world, Emacs manages the software (Turkish)](<lisp/gnuemacs.pdf>): a technology-philosophy essay that connects human needs, computers, software, Emacs, and Emacs Lisp in a four-link argument.
+- [QShell Lisp DSL architecture and design guide (Turkish)](<lisp/qshell_lisp.pdf>): a design guide for a Lisp-based DSL for system and configuration management, covering embedded versus standalone interpreters, a GNU Guile example, C/C++ interpreter components, sandboxing, atomic updates, and static zero-dependency packaging.
 - [GNU Emacs ecosystem and Visual Studio Enterprise comparison (Turkish)](<lisp/gnuemacs01.pdf>): a technical comparison for GNU Assembler, C, and C++ systems programming, with practical guidance on building a game engine on Ubuntu with an open-source toolchain.
 
 ### Distribution Planning
@@ -269,6 +270,8 @@ below:
 - **December 9, 2026:** Added `openfirst.pdf`, a Turkish-language software
   development and open-source roadmap covering engineering practice, product
   strategy, community contribution, and building in public.
+- **December 10, 2026:** Added `lisp/qshell_lisp.pdf`, a Turkish-language
+  design guide for a Lisp-based DSL for system and configuration management.
 
 The [ChangeLog](<ChangeLog>) records changes from the first commit through
 the latest project commit and names the documents added at each stage.

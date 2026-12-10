@@ -50,6 +50,7 @@ konuşma diline yakın bir New York üslubunda ABD İngilizcesi kullanır.
 
 - [QShell deposunu inceleme rehberi](<lisp/bu depoda dikkat etmem gereken yerler nelerdir qsh.pdf>) ([Markdown](<lisp/bu depoda dikkat etmem gereken yerler nelerdir qsh.md>)): Guile tabanlı mimariyi, incelenmesi gereken temel dizinleri ve sistem betiklerinde QShell kullanımını ele alan Türkçe bir rehber.
 - [Dünyayı yazılım yiyorsa, yazılımı Emacs yönetir](<lisp/gnuemacs.pdf>): İnsan ihtiyaçları, bilgisayar, yazılım, Emacs ve Emacs Lisp arasında dört halkalı bir mantık zinciri kuran teknoloji felsefesi denemesi.
+- [QShell Lisp DSL mimarisi ve tasarım rehberi](<lisp/qshell_lisp.pdf>): Sistem ve yapılandırma yönetimi için Lisp tabanlı DSL tasarımı; gömülü ve bağımsız yorumlayıcı yaklaşımları, GNU Guile örneği, C/C++ ile sıfırdan Lisp çekirdeği bileşenleri, sandboxing, atomik güncellemeler ve statik sıfır bağımlılıklı paketleme.
 - [GNU Emacs ekosistemi ve Visual Studio Enterprise karşılaştırması](<lisp/gnuemacs01.pdf>): GNU Assembler, C ve C++ sistem programlama için teknik karşılaştırma ve Ubuntu üzerinde açık kaynak araç zinciriyle oyun motoru geliştirme önerileri.
 
 ### Dağıtım Planlaması
@@ -269,6 +270,8 @@ Depoda ilk commit'ten son proje commit'ine kadar yapılan değişikliklerin
 - **9 Aralık 2026:** `openfirst.pdf` adlı, mühendislik pratiği, ürün stratejisi,
   topluluk katkısı ve build in public konularını kapsayan Türkçe yazılım
   geliştirme ve açık kaynak yol haritası eklendi.
+- **10 Aralık 2026:** `lisp/qshell_lisp.pdf` adlı, sistem ve yapılandırma
+  yönetimi için Lisp tabanlı DSL tasarımını ele alan Türkçe rehber eklendi.
 
 [ChangeLog](<ChangeLog>), ilk commit'ten son proje commit'ine kadar olan
 değişiklikleri tarih sırasıyla ve eklenen belgelerin adlarıyla kaydeder.

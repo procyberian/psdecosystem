@@ -316,3 +316,11 @@ plainspoken, direct, and without forced slang.
   review, pair programming, system design, test-driven development, open-core
   product strategy, good-first-issue contributions, documentation, and
   building in public.
+
+## 2026-12-10
+
+- Added `lisp/qshell_lisp.pdf`: a Turkish-language design guide for a
+  Lisp-based domain-specific language (QShell Lisp), covering embedded versus
+  standalone DSL approaches, a GNU Guile example, the five core components of a
+  from-scratch C/C++ Lisp interpreter, target configuration syntax, and
+  sandboxing, atomic updates, and static zero-dependency packaging.
