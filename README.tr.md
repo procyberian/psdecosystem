@@ -83,6 +83,7 @@ konuşma diline yakın bir New York üslubunda ABD İngilizcesi kullanır.
 - [QB Networks girişim önerisi](<organizations/qbnetworks_startup.pdf>) ([düzenlenebilir ODT](<organizations/qbnetworks_startup.odt>); [düz metin](<organizations/qbnetworks_startup.txt>))
 - [Serebral](<organizations/serebral.pdf>)
 - [MassCollabs hizmetleri](<organizations/mass.tr.pdf>)
+- [Açık kaynak ve dış kaynak partnerlikleri temelinde büyüme ve paydaşlık stratejileri](<partnersecosystem.pdf>) ([Markdown](<partnersecosystem.md>)): yalın çekirdek ekip, ticari teknoloji üreticileri ve açık kaynak vakıflarıyla ittifaklar, sektörel dikeyler ile bağımlılık, kalite ve gelir paylaşımı risklerini ele alan partnerlik temelli büyüme yazısı.
 
 ### PSD Organizasyonu ve Yönetişim
 
@@ -272,6 +273,9 @@ Depoda ilk commit'ten son proje commit'ine kadar yapılan değişikliklerin
   geliştirme ve açık kaynak yol haritası eklendi.
 - **10 Aralık 2026:** `lisp/qshell_lisp.pdf` adlı, sistem ve yapılandırma
   yönetimi için Lisp tabanlı DSL tasarımını ele alan Türkçe rehber eklendi.
+- **12 Aralık 2026:** Açık kaynak ve dış kaynak partnerlikleriyle büyümeyi ele
+  alan Türkçe strateji yazısı `partnersecosystem.pdf` ve Markdown kaynağı
+  eklendi.
 
 [ChangeLog](<ChangeLog>), ilk commit'ten son proje commit'ine kadar olan
 değişiklikleri tarih sırasıyla ve eklenen belgelerin adlarıyla kaydeder.

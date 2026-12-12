@@ -83,6 +83,7 @@ plainspoken and direct, never dressed up in forced slang.
 - [QB Networks startup proposal](<organizations/qbnetworks_startup.pdf>) ([editable ODT](<organizations/qbnetworks_startup.odt>); [plain text](<organizations/qbnetworks_startup.txt>))
 - [Serebral](<organizations/serebral.pdf>)
 - [MassCollabs services](<organizations/mass.tr.pdf>)
+- [Open-source and outsourcing partnership growth strategy (Turkish)](<partnersecosystem.pdf>) ([Markdown](<partnersecosystem.md>)): a partner-led growth paper on a lean core team, alliances with commercial technology vendors and open-source foundations, sector verticals, and the risks of lock-in, quality, and revenue sharing.
 
 ### PSD Organization and Governance
 
@@ -272,6 +273,9 @@ below:
   strategy, community contribution, and building in public.
 - **December 10, 2026:** Added `lisp/qshell_lisp.pdf`, a Turkish-language
   design guide for a Lisp-based DSL for system and configuration management.
+- **December 12, 2026:** Added `partnersecosystem.pdf` and its Markdown
+  source, a Turkish-language strategy paper on partner-led growth through
+  open-source and outsourcing partnerships.
 
 The [ChangeLog](<ChangeLog>) records changes from the first commit through
 the latest project commit and names the documents added at each stage.

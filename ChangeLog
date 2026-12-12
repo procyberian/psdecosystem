@@ -324,3 +324,14 @@ plainspoken, direct, and without forced slang.
   standalone DSL approaches, a GNU Guile example, the five core components of a
   from-scratch C/C++ Lisp interpreter, target configuration syntax, and
   sandboxing, atomic updates, and static zero-dependency packaging.
+
+## 2026-12-12
+
+- Added `partnersecosystem.pdf` and its Markdown source
+  `partnersecosystem.md`: a Turkish-language strategy paper on growth and
+  partnership through open-source and outsourcing relationships. It covers a
+  lean core team of three to ten people organized around five leadership roles,
+  positioning alongside commercial technology vendors and open-source
+  foundations, sector verticals such as defense, artificial intelligence,
+  fintech, and ERP, and an assessment of time-to-market, scalability,
+  partner lock-in, quality assurance, and intellectual property risks.
