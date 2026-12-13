@@ -335,3 +335,12 @@ plainspoken, direct, and without forced slang.
   foundations, sector verticals such as defense, artificial intelligence,
   fintech, and ERP, and an assessment of time-to-market, scalability,
   partner lock-in, quality assurance, and intellectual property risks.
+
+## 2026-12-13
+
+- Added `valgrind_kod_kalitesi.pdf`: a Turkish-language analysis of Valgrind's
+  code quality and architecture, covering its self-contained design without a
+  glibc dependency, the VEX intermediate representation behind its dynamic
+  binary instrumentation, portable C99/C11 with architecture-specific assembly,
+  regression testing across architectures, thread serialization and
+  performance limits, and the shift toward compiler sanitizers.

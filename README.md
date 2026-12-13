@@ -26,6 +26,7 @@ plainspoken and direct, never dressed up in forced slang.
 ### Software Development and Open Source
 
 - [Software development and open-source roadmap (Turkish)](<openfirst.pdf>): a guide from core practices to shipping your own product and gaining visibility in open source, covering deliberate practice, code review, pair programming, system design, test-driven development, open-core and MVP strategy, good first issues, documentation, and building in public.
+- [Valgrind code quality and architecture analysis (Turkish)](<valgrind_kod_kalitesi.pdf>): a systems-programming review of Valgrind's self-contained design, VEX intermediate representation, and dynamic binary instrumentation, plus its coding standards, regression testing, thread serialization limits, and the shift toward compiler sanitizers.
 
 ### User Interfaces and Development
 
@@ -276,6 +277,8 @@ below:
 - **December 12, 2026:** Added `partnersecosystem.pdf` and its Markdown
   source, a Turkish-language strategy paper on partner-led growth through
   open-source and outsourcing partnerships.
+- **December 13, 2026:** Added `valgrind_kod_kalitesi.pdf`, a Turkish-language
+  review of Valgrind's code quality and architecture for systems programming.
 
 The [ChangeLog](<ChangeLog>) records changes from the first commit through
 the latest project commit and names the documents added at each stage.

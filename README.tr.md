@@ -26,6 +26,7 @@ konuşma diline yakın bir New York üslubunda ABD İngilizcesi kullanır.
 ### Yazılım Geliştirme ve Açık Kaynak
 
 - [Yazılım geliştirme ve açık kaynak yol haritası](<openfirst.pdf>): Temel pratiklerden kendi ürününü çıkarmaya ve açık kaynak dünyasında tanınmaya uzanan rehber; bilinçli pratik, kod incelemesi, eşli programlama, sistem tasarımı, test odaklı geliştirme, open-core ve MVP stratejisi, good first issue katkıları, dokümantasyon ve build in public konularını ele alır.
+- [Valgrind aracının kod kalitesi ve mimari analizi](<valgrind_kod_kalitesi.pdf>): Valgrind'in sıfır dış bağımlılıklı tasarımını, VEX ara dilini ve dinamik ikili enstrümantasyonunu; kod standartlarını, regresyon testlerini, iş parçacığı serileştirmesinden kaynaklanan sınırlamaları ve derleyici tabanlı sanitizer'lara geçişi ele alan sistem programlama incelemesi.
 
 ### Kullanıcı Arayüzleri ve Geliştirme
 
@@ -275,6 +276,9 @@ Depoda ilk commit'ten son proje commit'ine kadar yapılan değişikliklerin
   yönetimi için Lisp tabanlı DSL tasarımını ele alan Türkçe rehber eklendi.
 - **12 Aralık 2026:** Açık kaynak ve dış kaynak partnerlikleriyle büyümeyi ele
   alan Türkçe strateji yazısı `partnersecosystem.pdf` ve Markdown kaynağı
+  eklendi.
+- **13 Aralık 2026:** Valgrind'in kod kalitesini ve mimarisini sistem
+  programlama açısından inceleyen Türkçe `valgrind_kod_kalitesi.pdf` belgesi
   eklendi.
 
 [ChangeLog](<ChangeLog>), ilk commit'ten son proje commit'ine kadar olan
