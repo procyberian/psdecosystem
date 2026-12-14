@@ -357,3 +357,12 @@ plainspoken, direct, and without forced slang.
   `openfirst.pdf` and `valgrind_kod_kalitesi.pdf` moved to `development/`,
   while `partnersecosystem.pdf` and `partnersecosystem.md` moved to
   `organizations/`.
+- Added `gtk/gnome_phosh.pdf`: a Turkish-language full-stack architecture
+  analysis for Debian GNU/Linux on ARM, covering Phosh and GTK4/libadwaita
+  interfaces, GNU Assembler and C/C++ system layers, embedded Guile REPL live
+  scripting, and Emacs/Geiser tooling.
+- Added `gtk/polyglot_gtk_mimari.pdf`: a Turkish-language universal application
+  architecture that treats GTK as a presentation layer, with GObject
+  Introspection bindings across systems and scripting languages, C ABI, D-Bus,
+  and socket bridges, and one codebase for desktop, Phosh mobile, and headless
+  server deployments.

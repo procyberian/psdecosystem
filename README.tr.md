@@ -34,6 +34,8 @@ konuşma diline yakın bir New York üslubunda ABD İngilizcesi kullanır.
 - [C++ Çekirdeği](<kernel/cppkernel.pdf>)
 - [Çekirdek Programlama 101](<kernel/kernel_programming_101.pdf>)
 - [Grafik arayüzlü ve Scheme destekli UEFI önyükleyici tasarımı](<kernel/bootloader.pdf>): Windows Boot Manager tarzı grafik arayüz, etkileşimli kurtarma REPL'i, gömülü s7 Scheme ve geri alma özellikli NixOS/Guix tarzı nesil yönetimi için mimari ve başlangıç kaynak kodu rehberi.
+- [ARM gömülü sistemlerde GTK4, Phosh, C/C++/Assembly ve Guile Scheme mimarisi](<gtk/gnome_phosh.pdf>): Debian GNU/Linux tabanlı ARM sistemlerde Phosh ve GTK4/libadwaita arayüzü, GAS/C/C++ sistem katmanları, gömülü Guile REPL ile canlı betikleme ve Emacs/Geiser geliştirme araçlarını ele alan tam spektrumlu mimari analizi.
+- [Çok dilli (polyglot) GTK4 ve Debian evrensel uygulama mimarisi](<gtk/polyglot_gtk_mimari.pdf>): GTK'yı sunum katmanı olarak konumlandıran; GObject Introspection ile sistem ve betik dillerine bağlayıcılar, C ABI, D-Bus ve soket köprüleri üzerinden masaüstü, Phosh mobil ve arayüzsüz sunucular için tek kod tabanı öneren mimari.
 - [Çerçeve tabanlı yapay zeka ile işletim sistemine entegre yapay zeka](<kernel/work.pdf>)
 - [Linux ve GNU geliştiricileri: Linux çekirdeğini çatallama ve lisanslama](<kernel/linuxgnudevelopers.pdf>)
 - [Hurd için C++ ile kullanıcı alanı sürücüsü yazabilir miyim?](<kernel/C++ Can I write userspace drivers with C++ for hurd.pdf>)
@@ -285,6 +287,9 @@ Depoda ilk commit'ten son proje commit'ine kadar yapılan değişikliklerin
   nesil yönetimi içeren UEFI önyükleyici tasarımını ele alan Türkçe
   `kernel/bootloader.pdf` eklendi; kök dizindeki kalan belgeler konu
   klasörlerine taşındı.
+- **14 Aralık 2026:** `gtk/` altına iki Türkçe GTK4 mimari yazısı eklendi: ARM,
+  Phosh, C/C++/Assembly ve Guile Scheme tam spektrum analizi ile masaüstü,
+  mobil ve arayüzsüz Debian sistemleri için çok dilli GTK4 uygulama mimarisi.
 
 [ChangeLog](<ChangeLog>), ilk commit'ten son proje commit'ine kadar olan
 değişiklikleri tarih sırasıyla ve eklenen belgelerin adlarıyla kaydeder.

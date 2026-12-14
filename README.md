@@ -34,6 +34,8 @@ plainspoken and direct, never dressed up in forced slang.
 - [C++ Kernel](<kernel/cppkernel.pdf>)
 - [Kernel Programming 101](<kernel/kernel_programming_101.pdf>)
 - [UEFI bootloader design with a graphical interface and Scheme support (Turkish)](<kernel/bootloader.pdf>): an architecture and starter-code guide for a UEFI bootloader with a Windows Boot Manager-style GUI, an interactive recovery REPL, embedded s7 Scheme, and NixOS/Guix-style generation management with rollback.
+- [GTK4, Phosh, C/C++/assembly, and Guile Scheme on ARM embedded systems (Turkish)](<gtk/gnome_phosh.pdf>): a full-stack architecture analysis for Debian GNU/Linux on ARM, covering Phosh and GTK4/libadwaita interfaces, GNU Assembler and C/C++ system layers, embedded Guile REPL live scripting, and Emacs/Geiser tooling.
+- [Polyglot GTK4 and Debian application architecture (Turkish)](<gtk/polyglot_gtk_mimari.pdf>): a universal desktop, server, and Phosh mobile architecture that treats GTK as a presentation layer, with GObject Introspection bindings across systems and scripting languages, C ABI, D-Bus, and socket bridges, and one codebase for desktop, mobile, and headless servers.
 - [Framework-based AI versus OS-integrated AI (Turkish)](<kernel/work.pdf>)
 - [Linux and GNU developers: forking the Linux kernel and licensing (Turkish)](<kernel/linuxgnudevelopers.pdf>)
 - [Can I Write Userspace Drivers with C++ for Hurd?](<kernel/C++ Can I write userspace drivers with C++ for hurd.pdf>)
@@ -285,6 +287,10 @@ below:
   guide to designing a UEFI bootloader with a graphical interface, an
   interactive REPL, Scheme scripting, and generation management; moved the
   remaining root-level documents into topic folders.
+- **December 14, 2026:** Added two Turkish-language GTK4 architecture papers in
+  `gtk/`: an ARM, Phosh, C/C++/assembly, and Guile Scheme full-stack analysis,
+  and a polyglot GTK4 application architecture for desktop, mobile, and
+  headless Debian systems.
 
 The [ChangeLog](<ChangeLog>) records changes from the first commit through
 the latest project commit and names the documents added at each stage.
