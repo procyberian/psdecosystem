@@ -25,14 +25,15 @@ konuşma diline yakın bir New York üslubunda ABD İngilizcesi kullanır.
 
 ### Yazılım Geliştirme ve Açık Kaynak
 
-- [Yazılım geliştirme ve açık kaynak yol haritası](<openfirst.pdf>): Temel pratiklerden kendi ürününü çıkarmaya ve açık kaynak dünyasında tanınmaya uzanan rehber; bilinçli pratik, kod incelemesi, eşli programlama, sistem tasarımı, test odaklı geliştirme, open-core ve MVP stratejisi, good first issue katkıları, dokümantasyon ve build in public konularını ele alır.
-- [Valgrind aracının kod kalitesi ve mimari analizi](<valgrind_kod_kalitesi.pdf>): Valgrind'in sıfır dış bağımlılıklı tasarımını, VEX ara dilini ve dinamik ikili enstrümantasyonunu; kod standartlarını, regresyon testlerini, iş parçacığı serileştirmesinden kaynaklanan sınırlamaları ve derleyici tabanlı sanitizer'lara geçişi ele alan sistem programlama incelemesi.
+- [Yazılım geliştirme ve açık kaynak yol haritası](<development/openfirst.pdf>): Temel pratiklerden kendi ürününü çıkarmaya ve açık kaynak dünyasında tanınmaya uzanan rehber; bilinçli pratik, kod incelemesi, eşli programlama, sistem tasarımı, test odaklı geliştirme, open-core ve MVP stratejisi, good first issue katkıları, dokümantasyon ve build in public konularını ele alır.
+- [Valgrind aracının kod kalitesi ve mimari analizi](<development/valgrind_kod_kalitesi.pdf>): Valgrind'in sıfır dış bağımlılıklı tasarımını, VEX ara dilini ve dinamik ikili enstrümantasyonunu; kod standartlarını, regresyon testlerini, iş parçacığı serileştirmesinden kaynaklanan sınırlamaları ve derleyici tabanlı sanitizer'lara geçişi ele alan sistem programlama incelemesi.
 
 ### Kullanıcı Arayüzleri ve Geliştirme
 
 - [PSD TUI](<interfaces/psdtui.pdf>) ve [PSD TUI, 2. belge](<interfaces/psdtui2.pdf>)
 - [C++ Çekirdeği](<kernel/cppkernel.pdf>)
 - [Çekirdek Programlama 101](<kernel/kernel_programming_101.pdf>)
+- [Grafik arayüzlü ve Scheme destekli UEFI önyükleyici tasarımı](<kernel/bootloader.pdf>): Windows Boot Manager tarzı grafik arayüz, etkileşimli kurtarma REPL'i, gömülü s7 Scheme ve geri alma özellikli NixOS/Guix tarzı nesil yönetimi için mimari ve başlangıç kaynak kodu rehberi.
 - [Çerçeve tabanlı yapay zeka ile işletim sistemine entegre yapay zeka](<kernel/work.pdf>)
 - [Linux ve GNU geliştiricileri: Linux çekirdeğini çatallama ve lisanslama](<kernel/linuxgnudevelopers.pdf>)
 - [Hurd için C++ ile kullanıcı alanı sürücüsü yazabilir miyim?](<kernel/C++ Can I write userspace drivers with C++ for hurd.pdf>)
@@ -84,7 +85,7 @@ konuşma diline yakın bir New York üslubunda ABD İngilizcesi kullanır.
 - [QB Networks girişim önerisi](<organizations/qbnetworks_startup.pdf>) ([düzenlenebilir ODT](<organizations/qbnetworks_startup.odt>); [düz metin](<organizations/qbnetworks_startup.txt>))
 - [Serebral](<organizations/serebral.pdf>)
 - [MassCollabs hizmetleri](<organizations/mass.tr.pdf>)
-- [Açık kaynak ve dış kaynak partnerlikleri temelinde büyüme ve paydaşlık stratejileri](<partnersecosystem.pdf>) ([Markdown](<partnersecosystem.md>)): yalın çekirdek ekip, ticari teknoloji üreticileri ve açık kaynak vakıflarıyla ittifaklar, sektörel dikeyler ile bağımlılık, kalite ve gelir paylaşımı risklerini ele alan partnerlik temelli büyüme yazısı.
+- [Açık kaynak ve dış kaynak partnerlikleri temelinde büyüme ve paydaşlık stratejileri](<organizations/partnersecosystem.pdf>) ([Markdown](<organizations/partnersecosystem.md>)): yalın çekirdek ekip, ticari teknoloji üreticileri ve açık kaynak vakıflarıyla ittifaklar, sektörel dikeyler ile bağımlılık, kalite ve gelir paylaşımı risklerini ele alan partnerlik temelli büyüme yazısı.
 
 ### PSD Organizasyonu ve Yönetişim
 
@@ -269,17 +270,21 @@ Depoda ilk commit'ten son proje commit'ine kadar yapılan değişikliklerin
 - **7 Aralık 2026:** `massforge/forgejos.pdf` adlı, Forgejo ile SourceHut'u
   karşılaştıran ve Codeberg, Disroot Git ve Masscollabs Forgejo örneklerini
   inceleyen İngilizce rehber eklendi.
-- **9 Aralık 2026:** `openfirst.pdf` adlı, mühendislik pratiği, ürün stratejisi,
-  topluluk katkısı ve build in public konularını kapsayan Türkçe yazılım
-  geliştirme ve açık kaynak yol haritası eklendi.
+- **9 Aralık 2026:** `development/openfirst.pdf` adlı, mühendislik pratiği,
+  ürün stratejisi, topluluk katkısı ve build in public konularını kapsayan
+  Türkçe yazılım geliştirme ve açık kaynak yol haritası eklendi.
 - **10 Aralık 2026:** `lisp/qshell_lisp.pdf` adlı, sistem ve yapılandırma
   yönetimi için Lisp tabanlı DSL tasarımını ele alan Türkçe rehber eklendi.
 - **12 Aralık 2026:** Açık kaynak ve dış kaynak partnerlikleriyle büyümeyi ele
-  alan Türkçe strateji yazısı `partnersecosystem.pdf` ve Markdown kaynağı
-  eklendi.
+  alan Türkçe strateji yazısı `organizations/partnersecosystem.pdf` ve Markdown
+  kaynağı eklendi.
 - **13 Aralık 2026:** Valgrind'in kod kalitesini ve mimarisini sistem
-  programlama açısından inceleyen Türkçe `valgrind_kod_kalitesi.pdf` belgesi
-  eklendi.
+  programlama açısından inceleyen Türkçe
+  `development/valgrind_kod_kalitesi.pdf` belgesi eklendi.
+- **14 Aralık 2026:** Grafik arayüz, etkileşimli REPL, Scheme betik desteği ve
+  nesil yönetimi içeren UEFI önyükleyici tasarımını ele alan Türkçe
+  `kernel/bootloader.pdf` eklendi; kök dizindeki kalan belgeler konu
+  klasörlerine taşındı.
 
 [ChangeLog](<ChangeLog>), ilk commit'ten son proje commit'ine kadar olan
 değişiklikleri tarih sırasıyla ve eklenen belgelerin adlarıyla kaydeder.

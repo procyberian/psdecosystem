@@ -311,7 +311,7 @@ plainspoken, direct, and without forced slang.
 
 ## 2026-12-09
 
-- Added `openfirst.pdf`: a Turkish-language software development and
+- Added `development/openfirst.pdf`: a Turkish-language software development and
   open-source roadmap for beginners, covering engineering practice, code
   review, pair programming, system design, test-driven development, open-core
   product strategy, good-first-issue contributions, documentation, and
@@ -327,20 +327,33 @@ plainspoken, direct, and without forced slang.
 
 ## 2026-12-12
 
-- Added `partnersecosystem.pdf` and its Markdown source
-  `partnersecosystem.md`: a Turkish-language strategy paper on growth and
-  partnership through open-source and outsourcing relationships. It covers a
-  lean core team of three to ten people organized around five leadership roles,
-  positioning alongside commercial technology vendors and open-source
-  foundations, sector verticals such as defense, artificial intelligence,
-  fintech, and ERP, and an assessment of time-to-market, scalability,
-  partner lock-in, quality assurance, and intellectual property risks.
+- Added `organizations/partnersecosystem.pdf` and its Markdown source
+  `organizations/partnersecosystem.md`: a Turkish-language strategy paper on
+  growth and partnership through open-source and outsourcing relationships. It
+  covers a lean core team of three to ten people organized around five
+  leadership roles, positioning alongside commercial technology vendors and
+  open-source foundations, sector verticals such as defense, artificial
+  intelligence, fintech, and ERP, and an assessment of time-to-market,
+  scalability, partner lock-in, quality assurance, and intellectual property
+  risks.
 
 ## 2026-12-13
 
-- Added `valgrind_kod_kalitesi.pdf`: a Turkish-language analysis of Valgrind's
-  code quality and architecture, covering its self-contained design without a
-  glibc dependency, the VEX intermediate representation behind its dynamic
-  binary instrumentation, portable C99/C11 with architecture-specific assembly,
-  regression testing across architectures, thread serialization and
-  performance limits, and the shift toward compiler sanitizers.
+- Added `development/valgrind_kod_kalitesi.pdf`: a Turkish-language analysis
+  of Valgrind's code quality and architecture, covering its self-contained
+  design without a glibc dependency, the VEX intermediate representation
+  behind its dynamic binary instrumentation, portable C99/C11 with
+  architecture-specific assembly, regression testing across architectures,
+  thread serialization and performance limits, and the shift toward compiler
+  sanitizers.
+
+## 2026-12-14
+
+- Added `kernel/bootloader.pdf`: a Turkish-language architecture and starter
+  code guide for a UEFI bootloader with a Windows Boot Manager-style graphical
+  interface, an interactive recovery REPL, embedded s7 Scheme scripting, and
+  NixOS/Guix-style generation management with rollback.
+- Reorganized the remaining root-level documents into English topic folders:
+  `openfirst.pdf` and `valgrind_kod_kalitesi.pdf` moved to `development/`,
+  while `partnersecosystem.pdf` and `partnersecosystem.md` moved to
+  `organizations/`.

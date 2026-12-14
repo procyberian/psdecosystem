@@ -25,14 +25,15 @@ plainspoken and direct, never dressed up in forced slang.
 
 ### Software Development and Open Source
 
-- [Software development and open-source roadmap (Turkish)](<openfirst.pdf>): a guide from core practices to shipping your own product and gaining visibility in open source, covering deliberate practice, code review, pair programming, system design, test-driven development, open-core and MVP strategy, good first issues, documentation, and building in public.
-- [Valgrind code quality and architecture analysis (Turkish)](<valgrind_kod_kalitesi.pdf>): a systems-programming review of Valgrind's self-contained design, VEX intermediate representation, and dynamic binary instrumentation, plus its coding standards, regression testing, thread serialization limits, and the shift toward compiler sanitizers.
+- [Software development and open-source roadmap (Turkish)](<development/openfirst.pdf>): a guide from core practices to shipping your own product and gaining visibility in open source, covering deliberate practice, code review, pair programming, system design, test-driven development, open-core and MVP strategy, good first issues, documentation, and building in public.
+- [Valgrind code quality and architecture analysis (Turkish)](<development/valgrind_kod_kalitesi.pdf>): a systems-programming review of Valgrind's self-contained design, VEX intermediate representation, and dynamic binary instrumentation, plus its coding standards, regression testing, thread serialization limits, and the shift toward compiler sanitizers.
 
 ### User Interfaces and Development
 
 - [PSD TUI](<interfaces/psdtui.pdf>) and [PSD TUI, document 2](<interfaces/psdtui2.pdf>)
 - [C++ Kernel](<kernel/cppkernel.pdf>)
 - [Kernel Programming 101](<kernel/kernel_programming_101.pdf>)
+- [UEFI bootloader design with a graphical interface and Scheme support (Turkish)](<kernel/bootloader.pdf>): an architecture and starter-code guide for a UEFI bootloader with a Windows Boot Manager-style GUI, an interactive recovery REPL, embedded s7 Scheme, and NixOS/Guix-style generation management with rollback.
 - [Framework-based AI versus OS-integrated AI (Turkish)](<kernel/work.pdf>)
 - [Linux and GNU developers: forking the Linux kernel and licensing (Turkish)](<kernel/linuxgnudevelopers.pdf>)
 - [Can I Write Userspace Drivers with C++ for Hurd?](<kernel/C++ Can I write userspace drivers with C++ for hurd.pdf>)
@@ -84,7 +85,7 @@ plainspoken and direct, never dressed up in forced slang.
 - [QB Networks startup proposal](<organizations/qbnetworks_startup.pdf>) ([editable ODT](<organizations/qbnetworks_startup.odt>); [plain text](<organizations/qbnetworks_startup.txt>))
 - [Serebral](<organizations/serebral.pdf>)
 - [MassCollabs services](<organizations/mass.tr.pdf>)
-- [Open-source and outsourcing partnership growth strategy (Turkish)](<partnersecosystem.pdf>) ([Markdown](<partnersecosystem.md>)): a partner-led growth paper on a lean core team, alliances with commercial technology vendors and open-source foundations, sector verticals, and the risks of lock-in, quality, and revenue sharing.
+- [Open-source and outsourcing partnership growth strategy (Turkish)](<organizations/partnersecosystem.pdf>) ([Markdown](<organizations/partnersecosystem.md>)): a partner-led growth paper on a lean core team, alliances with commercial technology vendors and open-source foundations, sector verticals, and the risks of lock-in, quality, and revenue sharing.
 
 ### PSD Organization and Governance
 
@@ -269,16 +270,21 @@ below:
 - **December 7, 2026:** Added `massforge/forgejos.pdf`, an English-language
   guide comparing Forgejo with SourceHut and reviewing the Codeberg, Disroot
   Git, and Masscollabs hosted Forgejo instances.
-- **December 9, 2026:** Added `openfirst.pdf`, a Turkish-language software
-  development and open-source roadmap covering engineering practice, product
-  strategy, community contribution, and building in public.
+- **December 9, 2026:** Added `development/openfirst.pdf`, a Turkish-language
+  software development and open-source roadmap covering engineering practice,
+  product strategy, community contribution, and building in public.
 - **December 10, 2026:** Added `lisp/qshell_lisp.pdf`, a Turkish-language
   design guide for a Lisp-based DSL for system and configuration management.
-- **December 12, 2026:** Added `partnersecosystem.pdf` and its Markdown
-  source, a Turkish-language strategy paper on partner-led growth through
-  open-source and outsourcing partnerships.
-- **December 13, 2026:** Added `valgrind_kod_kalitesi.pdf`, a Turkish-language
-  review of Valgrind's code quality and architecture for systems programming.
+- **December 12, 2026:** Added `organizations/partnersecosystem.pdf` and its
+  Markdown source, a Turkish-language strategy paper on partner-led growth
+  through open-source and outsourcing partnerships.
+- **December 13, 2026:** Added `development/valgrind_kod_kalitesi.pdf`, a
+  Turkish-language review of Valgrind's code quality and architecture for
+  systems programming.
+- **December 14, 2026:** Added `kernel/bootloader.pdf`, a Turkish-language
+  guide to designing a UEFI bootloader with a graphical interface, an
+  interactive REPL, Scheme scripting, and generation management; moved the
+  remaining root-level documents into topic folders.
 
 The [ChangeLog](<ChangeLog>) records changes from the first commit through
 the latest project commit and names the documents added at each stage.
