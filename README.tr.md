@@ -75,6 +75,11 @@ konuşma diline yakın bir New York üslubunda ABD İngilizcesi kullanır.
 - [MassForge ve bağımsız Git ekosisteminin geleceği (Türkçe video)](<massforge/MassForge_ve_Bağımsız_Git_Ekosisteminin_Geleceği.mp4>): MassForge vizyonunu ve bağımsız bir Git ekosistemini ele alan video.
 - [Git forge ve örnek karşılaştırma rehberi (İngilizce)](<massforge/forgejos.pdf>): Forgejo ile SourceHut'u karşılaştırır; ardından Codeberg, Disroot Git ve Masscollabs Forgejo örneklerini yönetişim, gizlilik, ölçek ve CI/CD açısından ele alır.
 
+### Amassivus
+
+- [On Lokasyonlu Veri Merkezi Bütçesi](<amassivus/On Lokasyonlu Veri Merkezi Bütçesi.pdf>) ([Markdown](<amassivus/On Lokasyonlu Veri Merkezi Bütçesi.md>)): QB Networks için dünyanın farklı bölgelerinde sıfırdan on veri merkezi kurulmasına yönelik ön fizibilite çalışması. Lokasyon başına yaklaşık 1 MW IT kapasitesi, toplam 600 fiziksel sunucu ve 300 kişilik işletme kadrosu varsayımıyla barındırılacak altı hizmet grubunu, aday şehirleri, yedekli enerji ve soğutmayı, 3-2-1 yedekleme mimarisini, Proxmox → OpenStack → özgün bulut geçişini, beş aşamalı açılım planını ve 300–600 milyon dolarlık ihtiyatlı yatırım aralığını ele alır.
+- [On Lokasyonlu Veri Merkezi Bütçesi 1: On Yıllık Plan](<amassivus/On Lokasyonlu Veri Merkezi Bütçesi 1.pdf>) ([Markdown](<amassivus/On Lokasyonlu Veri Merkezi Bütçesi 1.md>)): Aynı on lokasyon, 600 sunucu ve 300 personel temeli üzerinden 2027–2036 dönemi için hazırlanmış on yıllık bütçe modeli. 220 milyon dolarlık ilk yatırımı (CAPEX), ilk tam işletme yılında 62,26 milyon dolarlık işletme giderini (OPEX), 5. ve 8. yıllardaki donanım yenilemelerini ve %15 risk rezervini kapsayarak yaklaşık 1,14 milyar dolarlık toplam finansman ihtiyacına ulaşır; vergiler, finansman maliyetleri, büyük GPU kümeleri ve uluslararası telekom omurgası gibi model dışında kalan kalemleri de sıralar.
+
 ### Hizmet ve Güvenilirlik Mühendisliği
 
 - [Görev kritik hizmet manifestosu (İngilizce)](<serve/mission_critical_service_manifesto.pdf>) ([Markdown](<serve/mission_critical_service_manifesto.md>)): İnsanlığa hizmet olarak kod yazmayı, 7/24/365 güvenilirliği, tek nokta arızası olmamasını, savunmacı mühendisliği, gözlemlenebilirliği ve hızlı kurtarmayı ele alan mühendislik ilkeleri.
@@ -290,6 +295,10 @@ Depoda ilk commit'ten son proje commit'ine kadar yapılan değişikliklerin
 - **14 Aralık 2026:** `gtk/` altına iki Türkçe GTK4 mimari yazısı eklendi: ARM,
   Phosh, C/C++/Assembly ve Guile Scheme tam spektrum analizi ile masaüstü,
   mobil ve arayüzsüz Debian sistemleri için çok dilli GTK4 uygulama mimarisi.
+- **28 Aralık 2026:** `amassivus/` altına QB Networks veri merkezi bütçesiyle
+  ilgili iki Türkçe çalışma eklendi (Markdown ve PDF): 300–600 milyon dolarlık
+  yatırım aralığını öngören on lokasyonlu ön fizibilite planı ile 2027–2036
+  dönemi için yaklaşık 1,14 milyar dolarlık on yıllık bütçe modeli.
 
 [ChangeLog](<ChangeLog>), ilk commit'ten son proje commit'ine kadar olan
 değişiklikleri tarih sırasıyla ve eklenen belgelerin adlarıyla kaydeder.

@@ -75,6 +75,11 @@ plainspoken and direct, never dressed up in forced slang.
 - [MassForge and the future of an independent Git ecosystem (Turkish video)](<massforge/MassForge_ve_Bağımsız_Git_Ekosisteminin_Geleceği.mp4>): a video discussion of the MassForge vision and an independent Git ecosystem.
 - [Git forge and instance comparison guide (English)](<massforge/forgejos.pdf>): compares Forgejo with SourceHut, then reviews the Codeberg, Disroot Git, and Masscollabs hosted Forgejo instances in terms of governance, privacy, scale, and CI/CD.
 
+### Amassivus
+
+- [10-Location Data Center Budget (Turkish)](<amassivus/On Lokasyonlu Veri Merkezi Bütçesi.pdf>) ([Markdown](<amassivus/On Lokasyonlu Veri Merkezi Bütçesi.md>)): a pre-feasibility plan for QB Networks to build 10 greenfield data centers around the world, assuming about 1 MW of IT capacity per site, 600 physical servers, and a 300-person operating team. It covers the six hosted service groups, candidate locations, redundant power and cooling, a 3-2-1 backup design, a staged Proxmox to OpenStack to custom cloud path, a five-phase rollout, and a cautious $300-600 million investment range.
+- [10-Location Data Center Budget, Part 1: Ten-Year Plan (Turkish)](<amassivus/On Lokasyonlu Veri Merkezi Bütçesi 1.pdf>) ([Markdown](<amassivus/On Lokasyonlu Veri Merkezi Bütçesi 1.md>)): a 2027-2036 budget model built on the same 10-site, 600-server, 300-person baseline, covering $220 million in initial CAPEX, $62.26 million in first-year OPEX, hardware refreshes in years 5 and 8, and a 15% risk reserve, for roughly $1.14 billion total. It also lists what the model leaves out, including taxes, financing costs, large GPU clusters, and an international telecom backbone.
+
 ### Service and Reliability Engineering
 
 - [Mission-critical service manifesto (English)](<serve/mission_critical_service_manifesto.pdf>) ([Markdown](<serve/mission_critical_service_manifesto.md>)): engineering principles for coding as a service to humanity, 24/7/365 reliability, zero single points of failure, defensive engineering, observability, and rapid recovery.
@@ -291,6 +296,10 @@ below:
   `gtk/`: an ARM, Phosh, C/C++/assembly, and Guile Scheme full-stack analysis,
   and a polyglot GTK4 application architecture for desktop, mobile, and
   headless Debian systems.
+- **December 28, 2026:** Added two Turkish-language QB Networks data center
+  budget studies under `amassivus/`, in Markdown and PDF formats: a 10-site
+  pre-feasibility plan with a $300-600 million investment range, and a
+  2027-2036 ten-year budget model totaling about $1.14 billion.
 
 The [ChangeLog](<ChangeLog>) records changes from the first commit through
 the latest project commit and names the documents added at each stage.

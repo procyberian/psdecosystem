@@ -366,3 +366,23 @@ plainspoken, direct, and without forced slang.
   Introspection bindings across systems and scripting languages, C ABI, D-Bus,
   and socket bridges, and one codebase for desktop, Phosh mobile, and headless
   server deployments.
+
+## 2026-12-28
+
+- Added two Turkish-language QB Networks data center budget studies under
+  `amassivus/`, each in Markdown and PDF formats:
+  - `amassivus/On Lokasyonlu Veri Merkezi Bütçesi`: a pre-feasibility plan for
+    building 10 greenfield data centers around the world, assuming about 1 MW
+    of IT capacity per site, 600 physical servers, and a 300-person operating
+    team. It covers the six hosted service groups, candidate locations,
+    redundant power and cooling, a 3-2-1 backup design, a staged Proxmox to
+    OpenStack to custom cloud path, a five-phase rollout, and a cautious
+    $300-600 million investment range.
+  - `amassivus/On Lokasyonlu Veri Merkezi Bütçesi 1`: a 2027-2036 ten-year
+    budget model built on the same 10-site, 600-server, 300-person baseline.
+    It estimates $220 million in initial CAPEX, $62.26 million in first-year
+    OPEX, $713.70 million in ten-year operating costs, $60 million in hardware
+    refreshes in years 5 and 8, and a 15% risk reserve, for roughly $1.14
+    billion total. It also lists what the model leaves out, including taxes,
+    financing costs, large GPU clusters, and an international telecom
+    backbone.
