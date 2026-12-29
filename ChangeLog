@@ -386,3 +386,16 @@ plainspoken, direct, and without forced slang.
     billion total. It also lists what the model leaves out, including taxes,
     financing costs, large GPU clusters, and an international telecom
     backbone.
+
+## 2026-12-29
+
+- Added `development/assembly_c_cpp_ve_paket_yoneticisi.pdf`: a Turkish-language
+  two-part systems paper. Part 1 compares Assembly, C, and C++ on abstraction
+  level, portability, paradigm, memory management and safety, performance and
+  compilation, and typical use cases. Part 2 lays out an AGPL-3.0-or-later
+  focused package manager built in pure C and C++ around the GNU Toolchain,
+  covering a thin low-level system abstraction layer, a DAG dependency solver,
+  bootstrap with zero external runtimes, isolated and cross-compiled source
+  builds, SPDX license enforcement and automatic source bundling, ELF/ABI
+  checks, atomic transactions with rollback, and a four-stage roadmap toward
+  an LFS-style bootstrap and a custom microkernel.

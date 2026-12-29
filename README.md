@@ -27,6 +27,7 @@ plainspoken and direct, never dressed up in forced slang.
 
 - [Software development and open-source roadmap (Turkish)](<development/openfirst.pdf>): a guide from core practices to shipping your own product and gaining visibility in open source, covering deliberate practice, code review, pair programming, system design, test-driven development, open-core and MVP strategy, good first issues, documentation, and building in public.
 - [Valgrind code quality and architecture analysis (Turkish)](<development/valgrind_kod_kalitesi.pdf>): a systems-programming review of Valgrind's self-contained design, VEX intermediate representation, and dynamic binary instrumentation, plus its coding standards, regression testing, thread serialization limits, and the shift toward compiler sanitizers.
+- [Assembly, C, and C++ comparison and an AGPLv3-or-later package manager architecture (Turkish)](<development/assembly_c_cpp_ve_paket_yoneticisi.pdf>): a two-part systems paper comparing Assembly, C, and C++ across abstraction, portability, memory management, compilation, and use cases, then designing a self-hosting C/C++ package manager built on the GNU Toolchain with source builds, isolated chroot/namespace builds, cross-compilation, SPDX license enforcement, automatic source bundling for AGPLv3-or-later compliance, ELF/ABI checks, and atomic rollback.
 
 ### User Interfaces and Development
 
@@ -300,6 +301,10 @@ below:
   budget studies under `amassivus/`, in Markdown and PDF formats: a 10-site
   pre-feasibility plan with a $300-600 million investment range, and a
   2027-2036 ten-year budget model totaling about $1.14 billion.
+- **December 29, 2026:** Added `development/assembly_c_cpp_ve_paket_yoneticisi.pdf`,
+  a Turkish-language comparison of Assembly, C, and C++ paired with an
+  architecture for a self-hosting, AGPLv3-or-later focused C/C++ package
+  manager.
 
 The [ChangeLog](<ChangeLog>) records changes from the first commit through
 the latest project commit and names the documents added at each stage.

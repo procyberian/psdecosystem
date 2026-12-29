@@ -27,6 +27,7 @@ konuşma diline yakın bir New York üslubunda ABD İngilizcesi kullanır.
 
 - [Yazılım geliştirme ve açık kaynak yol haritası](<development/openfirst.pdf>): Temel pratiklerden kendi ürününü çıkarmaya ve açık kaynak dünyasında tanınmaya uzanan rehber; bilinçli pratik, kod incelemesi, eşli programlama, sistem tasarımı, test odaklı geliştirme, open-core ve MVP stratejisi, good first issue katkıları, dokümantasyon ve build in public konularını ele alır.
 - [Valgrind aracının kod kalitesi ve mimari analizi](<development/valgrind_kod_kalitesi.pdf>): Valgrind'in sıfır dış bağımlılıklı tasarımını, VEX ara dilini ve dinamik ikili enstrümantasyonunu; kod standartlarını, regresyon testlerini, iş parçacığı serileştirmesinden kaynaklanan sınırlamaları ve derleyici tabanlı sanitizer'lara geçişi ele alan sistem programlama incelemesi.
+- [Assembly, C ve C++ karşılaştırması ve AGPLv3-or-later odaklı paket yöneticisi mimarisi](<development/assembly_c_cpp_ve_paket_yoneticisi.pdf>): İki bölümlük sistem programlama yazısı. İlk bölüm Assembly, C ve C++ dillerini soyutlama düzeyi, taşınabilirlik, bellek yönetimi, derleme süreci ve kullanım alanları açısından karşılaştırır; ikinci bölüm GNU Toolchain üzerinde saf C ve C++ ile kendi kendini derleyebilen, kaynak koddan derleme, izole ve çapraz derleme, SPDX lisans denetimi, AGPLv3-or-later için otomatik kaynak kod paketlemesi, ELF/ABI doğrulaması ve atomik geri alma sunan özgün paket yöneticisi mimarisini ve dört aşamalı yol haritasını ele alır.
 
 ### Kullanıcı Arayüzleri ve Geliştirme
 
@@ -299,6 +300,9 @@ Depoda ilk commit'ten son proje commit'ine kadar yapılan değişikliklerin
   ilgili iki Türkçe çalışma eklendi (Markdown ve PDF): 300–600 milyon dolarlık
   yatırım aralığını öngören on lokasyonlu ön fizibilite planı ile 2027–2036
   dönemi için yaklaşık 1,14 milyar dolarlık on yıllık bütçe modeli.
+- **29 Aralık 2026:** Assembly, C ve C++ karşılaştırmasını ve kendi kendini
+  derleyebilen, AGPLv3-or-later odaklı C/C++ paket yöneticisi mimarisini ele
+  alan Türkçe `development/assembly_c_cpp_ve_paket_yoneticisi.pdf` eklendi.
 
 [ChangeLog](<ChangeLog>), ilk commit'ten son proje commit'ine kadar olan
 değişiklikleri tarih sırasıyla ve eklenen belgelerin adlarıyla kaydeder.
